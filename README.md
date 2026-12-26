@@ -54,7 +54,7 @@
 
 <div>
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=git,jest,junit,figma)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=git,jest,junit,docker,kafka,figma)
     
 </div>
 
